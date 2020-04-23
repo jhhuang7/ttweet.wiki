@@ -1,1 +1,1 @@
-Welcome to the [ttweet](https://github.com/jhhuang7/ttweet) wiki!
+Welcome to the [ttweet](https://jhhuang7.github.io/ttweet) wiki!
